@@ -1,0 +1,8 @@
+{
+  "name": "AmitSafe",
+  "description": "Secure Private Gallery Vault for Android, featuring Glassmorphic AMOLED UI, PIN lock, and secure media storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
